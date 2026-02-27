@@ -10,3 +10,17 @@
 local.properties
 *.keystore
 *.jks
+
+# Secrets & environment files
+.env
+.env.*
+*.env
+secrets/
+*.secret
+*.pem
+*.p12
+*.pfx
+*.credentials
+api-keys.properties
+google-services.json
+service-account*.json
